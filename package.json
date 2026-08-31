@@ -1,0 +1,19 @@
+{
+  "name": "seamfix-ts-assignment",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "assignment-1": "npx tsx ./assignment-1/index.ts",
+    "assignment-2": "npx tsx ./assignment-2/index.ts",
+    "assignment-3": "npx tsx ./assignment-3/index.ts",
+    "all": "npm run assignment-1 && npm run assignment-2 && npm run assignment-3"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "devDependencies": {
+    "typescript": "^7.0.2"
+  }
+}
